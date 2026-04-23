@@ -2,8 +2,39 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    cursor: none;
 }
+
 html, body{
     height: 100%;
     width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mouse-follower {
+    position: fixed;
+    width: 30px;
+    height: 30px;
+    background: white;
+    border-radius: 50%;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    transition: width 0.2s ease, height 0.2s ease;
+    mix-blend-mode: difference;
+    z-index: 9999;
+}
+
+.hover-text{
+    color: white;
+    font-size: 80px;
+    position: relative;
+    z-index: 1;
 }
